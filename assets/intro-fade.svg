@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="48" viewBox="0 0 680 48" role="img" aria-label="Hi, I'm Pinja. Nurse and computer scientist. Biomedical engineering at the University of Oulu. Health technology and UX.">
+  <style>
+    text {
+      font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      fill: #c48b9f;
+      text-anchor: middle;
+      opacity: 0;
+    }
+    .l1 { animation: slidefade 18s ease-in-out infinite; }
+    .l2 { animation: slidefade 18s ease-in-out infinite 4.5s; }
+    .l3 { animation: slidefade 18s ease-in-out infinite 9s; }
+    .l4 { animation: slidefade 18s ease-in-out infinite 13.5s; }
+    @keyframes slidefade {
+      0% { opacity: 0; transform: translateX(-36px); }
+      6% { opacity: 1; transform: translateX(0); }
+      19% { opacity: 1; transform: translateX(0); }
+      25% { opacity: 0; transform: translateX(36px); }
+      100% { opacity: 0; transform: translateX(36px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .l1, .l2, .l3, .l4 { animation: none; transform: none; }
+      .l1 { opacity: 1; }
+    }
+  </style>
+  <text class="l1" x="340" y="31">Hi, I'm Pinja</text>
+  <text class="l2" x="340" y="31">Nurse &amp; computer scientist</text>
+  <text class="l3" x="340" y="31">Biomedical engineering @ Uni Oulu</text>
+  <text class="l4" x="340" y="31">Health technology &amp; UX</text>
+</svg>
